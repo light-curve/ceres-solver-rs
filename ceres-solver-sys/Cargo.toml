@@ -30,7 +30,7 @@ pkg-config = { version = "0.3", optional = true }
 vcpkg = "0.2"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 
 [package.metadata.docs.rs]
 features = ["source"]
