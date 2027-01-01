@@ -29,7 +29,7 @@ path = "./ceres-solver-sys"
 version = "2"
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
 rand = "0.10"
 rand_chacha = "0.10"
 rand_distr = "0.6"
