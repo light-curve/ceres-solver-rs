@@ -103,7 +103,9 @@ jobs:
           echo "LIBRARY_PATH=$(brew --prefix)/lib:$LIBRARY_PATH" >> $GITHUB_ENV
       - name: Install ceres on macOS
         if: ${{ runner.os == 'macOS' }}
-        run: brew install ceres-solver
+        run: |
+          brew update
+          brew install ceres-solver
       - name: Cache vcpkg binary cache
         if: ${{ runner.os == 'Windows' }}
         uses: actions/cache@v6
